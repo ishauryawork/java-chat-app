@@ -1,0 +1,48 @@
+[2026-07-18 14:32:12] SERVER STARTED on port 5000
+[2026-07-18 14:32:44] [14:32:44] *** Al has joined the chat ***
+[2026-07-18 14:33:07] [14:33:07] *** sam has joined the chat ***
+[2026-07-18 14:33:10] [14:33:10] sam: hii
+[2026-07-18 14:33:58] [14:33:58] SERVER: is now known as Ali
+[2026-07-18 14:34:23] [14:34:23] Ali: /wsam hey
+[2026-07-18 14:34:48] [PRIVATE] [14:34:48] (private) Ali: heyy
+[2026-11-12 10:03:36] SERVER STARTED on port 5050
+[2026-11-12 10:04:43] SERVER STARTED on port 5050
+[2026-11-12 10:04:45] [10:04:45] *** Alice has joined the chat ***
+[2026-11-12 10:04:45] [10:04:45] Alice: Hello from Alice!
+[2026-11-12 10:04:45] [10:04:45] *** Alice has left the chat ***
+[2026-11-12 10:04:46] [10:04:46] *** Bob has joined the chat ***
+[2026-11-12 10:04:46] [10:04:46] Bob: Hey Alice!
+[2026-11-12 10:04:46] [10:04:46] *** Bob has left the chat ***
+[2026-11-12 10:04:59] SERVER STARTED on port 5050
+[2026-11-12 10:05:00] [10:05:00] *** Alice has joined the chat ***
+[2026-11-12 10:05:01] [10:05:01] Alice: Hello Bob!
+[2026-11-12 10:05:01] [10:05:01] *** Bob has joined the chat ***
+[2026-11-12 10:05:02] [10:05:02] Bob: Hey Alice, saw your message!
+[2026-11-12 10:05:02] [PRIVATE] [10:05:02] (private) Bob: top-secret whisper
+[2026-11-12 10:05:03] [10:05:03] *** Bob has left the chat ***
+[2026-11-12 10:05:04] [10:05:04] *** Alice has left the chat ***
+[2026-11-12 10:05:56] SERVER STARTED on port 5050
+[2026-11-12 10:16:16] SERVER STARTED on port 5050
+[2026-11-12 10:16:57] SERVER STARTED on port 5050
+[2026-11-12 10:18:50] SERVER STARTED on port 5050
+[2026-11-12 10:19:36] [10:19:36] *** shaurya  has joined the chat ***
+[2026-11-12 10:19:40] [10:19:40] shaurya : hi 
+[2026-11-12 10:19:44] [10:19:44] shaurya : hello 
+[2026-11-12 10:19:57] [10:19:57] *** shaurya  has joined the chat ***
+[2026-11-12 10:19:59] [10:19:59] shaurya : hi
+[2026-11-12 10:20:28] [10:20:28] *** shaurya  has left the chat ***
+[2026-11-12 10:20:53] SERVER STARTED on port 5050
+[2026-11-12 10:22:31] SERVER STARTED on port 5050
+[2026-11-12 10:22:38] [10:22:38] *** shaurya  has joined the chat ***
+[2026-11-12 10:22:42] [10:22:42] *** dev has joined the chat ***
+[2026-11-12 10:22:50] [10:22:50] shaurya : hi
+[2026-11-12 10:22:54] [10:22:54] dev: hello
+[2026-11-12 10:32:50] [10:32:50] *** shaurya  has left the chat ***
+[2026-11-12 10:32:54] [10:32:54] *** dev has left the chat ***
+[2026-11-12 10:59:03] SERVER STARTED on port 5050
+[2026-11-12 11:01:18] [11:01:18] *** dev has joined the chat ***
+[2026-11-12 11:01:53] [11:01:53] *** vanshik has joined the chat ***
+[2026-11-12 11:03:19] [11:03:19] vanshik: hi
+[2026-11-12 11:04:02] [11:04:02] dev: hi
+[2026-11-12 11:06:05] [11:06:05] *** vanshik has left the chat ***
+[2026-11-12 11:06:06] [11:06:06] *** dev has left the chat ***

@@ -1,0 +1,13 @@
+=========================================
+ Java Chat Server - Socket Programming 
+=========================================
+Starting server on port 5050 ...
+Server is up and listening on port 5050
+Waiting for clients to connect...
+
+New connection from /127.0.0.1
+dev has joined the chat.
+New connection from /127.0.0.1
+vanshik has joined the chat.
+vanshik has left the chat.
+dev has left the chat.
