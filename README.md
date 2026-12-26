@@ -305,7 +305,7 @@ and structuring a multi-package Java project for real-world readability.
 
 ## 13. Author
 
-Built by Sam as a GTU Java course project and GitHub portfolio piece.
+Built by Shaurya as a GTU Java course project and GitHub portfolio piece.
 
 ## 14. Screenshot
 <img width="1580" height="916" alt="gui-chat png" src="https://github.com/user-attachments/assets/31849761-3ce8-473a-bc79-b4949299ae86" />
